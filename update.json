@@ -1,7 +1,7 @@
 {
-    "version":  "2.6.0",
-    "url":  "https://github.com/hovierrodrigez4-arch/vetka-launcher/releases/download/v2.6.0/VetkaLauncher-2.6.0-setup.exe",
-    "sha256":  "2eb7b5492db956b3bc7263cfd689fcc9a9499a268ee4596f7816325e2f6d5882",
-    "notes":  "Ветка 2.6.0 — Vektor Design System (Liquid Glass, острова, сворачиваемый сайдбар), Радар друзей, Снимки мира, Delta-сравнение SHA-256 модов, авто-фикс OnlineMode=false, Отчёт о вылете в 1 клик, Книга достижений Ветки и фикс кэша автообновлений.",
-    "publishedAt":  "2027-01-02T17:27:01.8203592Z"
+  "version": "2.6.1",
+  "url": "https://github.com/hovierrodrigez4-arch/vetka-launcher/releases/download/v2.6.1/VetkaLauncher-2.6.1-setup.exe",
+  "sha256": "63ca6499aac10452e0ce0ce49c59fefbedc6c2e35ce6993ffb5428129b010fed",
+  "notes": "Ветка 2.6.1 — Модульный рефакторинг App.vue (1826 → 92 строк), плавающий сворачиваемый сайдбар Liquid Glass по умолчанию (Ctrl+B), вынос views/composables/modals, фикс алиаса @ в Vite.",
+  "publishedAt": "2027-01-02T17:40:49.2758853Z"
 }
