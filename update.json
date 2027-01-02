@@ -1,0 +1,7 @@
+{
+    "version":  "2.3.0",
+    "url":  "https://github.com/hovierrodrigez4-arch/vetka-launcher/releases/download/v2.3.0/VetkaLauncher-2.3.0-setup.exe",
+    "sha256":  "4e5c9bdfe137dc0f8245bdf0c77cfe42c5db52d8be78c18e783042fd87ef4832",
+    "notes":  "Ветка 2.3.0 — единая тема для всех компонентов, полная персонализация (боковая/верхняя навигация, свой цвет, масштаб), 10 новых фич и новый CDN-апдейтер с автопроверкой каждые 60 сек.",
+    "publishedAt":  "2027-01-02T16:54:47.7174534Z"
+}
