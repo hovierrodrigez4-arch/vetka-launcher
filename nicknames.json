@@ -1,0 +1,11 @@
+{
+    "version":  1,
+    "bindings":  {
+                     "hovier":  {
+                                    "username":  "Hovier",
+                                    "hwid":  "82b3920a07e23b17fb4f16f43a109843e929e3427870db8d0b37782d6a8281a4",
+                                    "role":  "creator",
+                                    "claimedAt":  "2027-01-02T16:44:17.0639198Z"
+                                }
+                 }
+}
