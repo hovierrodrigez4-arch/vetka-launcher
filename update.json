@@ -1,7 +1,7 @@
 {
-    "version":  "2.4.0",
-    "url":  "https://github.com/hovierrodrigez4-arch/vetka-launcher/releases/download/v2.4.0/VetkaLauncher-2.4.0-setup.exe",
-    "sha256":  "d52e1e3e1ab3a7dd2db48f204307f802a57d4e9c71ec4e5bd39bcc5dc3030a13",
-    "notes":  "Ветка 2.4.0 — шрифт Rubik везде, уникальные параллакс-арты для каждой сборки (6 стилей), избранное прямо на Главной, кнопка удаления с подтверждением и своё контекстное меню на всех элементах.",
-    "publishedAt":  "2027-01-02T17:05:02.8107116Z"
+    "version":  "2.5.0",
+    "url":  "https://github.com/hovierrodrigez4-arch/vetka-launcher/releases/download/v2.5.0/VetkaLauncher-2.5.0-setup.exe",
+    "sha256":  "c91573ee491b35ec2a84f444d3900eef5bba250544844d1a142234165f1eb5b3",
+    "notes":  "Ветка 2.5.0 (Новогоднее обновление!) — вшитые новогодние фоны Minecraft (еловая ветка с фонарями и зимняя тайга), мягкий снегопад (отключается в Настройках) и параллакс-эффект.",
+    "publishedAt":  "2027-01-02T17:12:08.3776867Z"
 }
