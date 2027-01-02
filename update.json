@@ -1,7 +1,7 @@
 {
-    "version":  "2.5.0",
-    "url":  "https://github.com/hovierrodrigez4-arch/vetka-launcher/releases/download/v2.5.0/VetkaLauncher-2.5.0-setup.exe",
-    "sha256":  "c91573ee491b35ec2a84f444d3900eef5bba250544844d1a142234165f1eb5b3",
-    "notes":  "Ветка 2.5.0 (Новогоднее обновление!) — вшитые новогодние фоны Minecraft (еловая ветка с фонарями и зимняя тайга), мягкий снегопад (отключается в Настройках) и параллакс-эффект.",
-    "publishedAt":  "2027-01-02T17:12:08.3776867Z"
+    "version":  "2.5.1",
+    "url":  "https://github.com/hovierrodrigez4-arch/vetka-launcher/releases/download/v2.5.1/VetkaLauncher-2.5.1-setup.exe",
+    "sha256":  "db6fa86a79d9fa457ef7682a57e800ce6166afb6ed4bf352ab0e648a2cbb8051",
+    "notes":  "Ветка 2.5.1 — Liquid Glass полировка по глобальным стандартам (saturate 175%, reduced-motion/transparency, tabular-nums) и чистая сборка Rust без предупреждений.",
+    "publishedAt":  "2027-01-02T17:14:53.8146265Z"
 }
