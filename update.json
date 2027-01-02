@@ -1,7 +1,7 @@
 {
-    "version":  "2.5.1",
-    "url":  "https://github.com/hovierrodrigez4-arch/vetka-launcher/releases/download/v2.5.1/VetkaLauncher-2.5.1-setup.exe",
-    "sha256":  "db6fa86a79d9fa457ef7682a57e800ce6166afb6ed4bf352ab0e648a2cbb8051",
-    "notes":  "Ветка 2.5.1 — Liquid Glass полировка по глобальным стандартам (saturate 175%, reduced-motion/transparency, tabular-nums) и чистая сборка Rust без предупреждений.",
-    "publishedAt":  "2027-01-02T17:14:53.8146265Z"
+    "version":  "2.6.0",
+    "url":  "https://github.com/hovierrodrigez4-arch/vetka-launcher/releases/download/v2.6.0/VetkaLauncher-2.6.0-setup.exe",
+    "sha256":  "2eb7b5492db956b3bc7263cfd689fcc9a9499a268ee4596f7816325e2f6d5882",
+    "notes":  "Ветка 2.6.0 — Vektor Design System (Liquid Glass, острова, сворачиваемый сайдбар), Радар друзей, Снимки мира, Delta-сравнение SHA-256 модов, авто-фикс OnlineMode=false, Отчёт о вылете в 1 клик, Книга достижений Ветки и фикс кэша автообновлений.",
+    "publishedAt":  "2027-01-02T17:27:01.8203592Z"
 }
